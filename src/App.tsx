@@ -1,17 +1,16 @@
-import { useState } from 'react'
-import Home from './pages/Home'
-import Navbar from './components/Navbar'
-import './App.css'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import PokemonDetail from "./pages/PokemonDetail";
 
 function App() {
-
-  return (
-    <>
-        <Navbar />
-
-        <Home />
-    </>
-  )
+    return (
+        <BrowserRouter>
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/pokemon/:id" element={<PokemonDetail />} />
+            </Routes>
+        </BrowserRouter>
+    );
 }
 
-export default App
+export default App;

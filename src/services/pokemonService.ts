@@ -1,11 +1,11 @@
 const API_URL = "https://pokeapi.co/api/v2";
 
 
-export const getPokemons = async () => {
+export const getPokemons = async (valorCantidad: number) => {
 
 
     const response = await fetch(
-        `${API_URL}/pokemon?limit=20`
+        `${API_URL}/pokemon?limit=${valorCantidad}`
     );
 
 
