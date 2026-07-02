@@ -29,14 +29,14 @@ function PokemonDetail() {
             <h3>Tipos</h3>
             <ul>
                 {pokemon.types.map((t: any) => (
-                    <li key={t.type.name}>{t.type.name}</li>
+                    <p key={t.type.name}>{t.type.name}</p>
                 ))}
             </ul>
 
             <h3>Habilidades</h3>
             <ul>
                 {pokemon.abilities.map((h: any) => (
-                    <li key={h.ability.name}>{h.ability.name}</li>
+                    <p key={h.ability.name}>{h.ability.name}</p>
                 ))}
             </ul>
 
